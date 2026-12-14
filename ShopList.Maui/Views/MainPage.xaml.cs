@@ -4,10 +4,11 @@ namespace ShopList.Maui.Views;
 
 public partial class MainPage : ContentPage
 {
-	public MainPage()
-	{
+    public MainPage()
+    {
 
-		InitializeComponent();
-		//BindingContext = new MainViewModel();
+        InitializeComponent();
+        //BindingContext = new MainViewModel();
+       
     }
 }

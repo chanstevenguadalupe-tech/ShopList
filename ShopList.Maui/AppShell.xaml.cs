@@ -9,7 +9,8 @@ namespace ShopList.Maui
             InitializeComponent();
 
             //Agrega las rutas de las páginas de la aplicación
-            Routing.RegisterRoute(nameof(EdditShopListItemPage), typeof(EdditShopListItemPage));    
+            Routing.RegisterRoute(nameof(EdditShopListItemPage), typeof(EdditShopListItemPage));
+            Routing.RegisterRoute(nameof(ItemDetailPage), typeof(ItemDetailPage));
         }
     }
 }

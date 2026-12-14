@@ -7,6 +7,11 @@ namespace ShopList.Maui
         public App()
         {
             InitializeComponent();
+            InitializeDb();
+        }
+        private async void InitializeDb()
+        {
+            await Data.AppSQLiteDataBase.InitializeDataBaseAsync();
         }
 
         protected override Window CreateWindow(IActivationState? activationState)
